@@ -63,5 +63,8 @@ luac.out
 /Projects/**/*.png
 /Projects/**/*.jpg
 
+# Config Files
+imgui.ini
+
 # Cubewright Project File
 *.cwproj
