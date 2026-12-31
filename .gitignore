@@ -1,3 +1,18 @@
+# Logs
+logs/
+*.log
+
+# Editor directories and files
+/.vscode/
+/.vscode/*
+!.vscode/extensions.json
+*.code-workspace
+.DS_Store
+
+# IDE files
+*.sln
+.idea
+
 # Compiled Lua sources
 luac.out
 
@@ -38,3 +53,15 @@ luac.out
 *.i*86
 *.x86_64
 *.hex
+
+# Resources
+*.wav
+*.mp3
+*.ogg
+*.mtl
+*.gltf
+/Projects/*.png
+/Projects/*.jpg
+
+# Cubewright Project File
+*.cwproj
